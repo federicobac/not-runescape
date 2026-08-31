@@ -1,6 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="VcsDirectoryMappings">
+    <mapping directory="$PROJECT_DIR$/../ChatterSocialMedia" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/../dotnetdemo" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/../firstCSharp" vcs="Git" />
     <mapping directory="$PROJECT_DIR$" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/../practicePullRequestGit" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/../serverdemoint" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/../webappdemo" vcs="Git" />
   </component>
 </project>
