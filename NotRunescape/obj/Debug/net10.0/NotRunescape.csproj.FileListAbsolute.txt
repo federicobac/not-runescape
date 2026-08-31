@@ -12,3 +12,18 @@ C:\Users\kan\Education material\NotRunescape\NotRunescape\obj\Debug\net10.0\refi
 C:\Users\kan\Education material\NotRunescape\NotRunescape\obj\Debug\net10.0\NotRunescape.pdb
 C:\Users\kan\Education material\NotRunescape\NotRunescape\obj\Debug\net10.0\NotRunescape.genruntimeconfig.cache
 C:\Users\kan\Education material\NotRunescape\NotRunescape\obj\Debug\net10.0\ref\NotRunescape.dll
+D:\Documents\EASV\Second Year\3rd Semester\Programming II\not-runescape\NotRunescape\bin\Debug\net10.0\NotRunescape.exe
+D:\Documents\EASV\Second Year\3rd Semester\Programming II\not-runescape\NotRunescape\bin\Debug\net10.0\NotRunescape.deps.json
+D:\Documents\EASV\Second Year\3rd Semester\Programming II\not-runescape\NotRunescape\bin\Debug\net10.0\NotRunescape.runtimeconfig.json
+D:\Documents\EASV\Second Year\3rd Semester\Programming II\not-runescape\NotRunescape\bin\Debug\net10.0\NotRunescape.dll
+D:\Documents\EASV\Second Year\3rd Semester\Programming II\not-runescape\NotRunescape\bin\Debug\net10.0\NotRunescape.pdb
+D:\Documents\EASV\Second Year\3rd Semester\Programming II\not-runescape\NotRunescape\obj\Debug\net10.0\NotRunescape.GeneratedMSBuildEditorConfig.editorconfig
+D:\Documents\EASV\Second Year\3rd Semester\Programming II\not-runescape\NotRunescape\obj\Debug\net10.0\NotRunescape.AssemblyInfoInputs.cache
+D:\Documents\EASV\Second Year\3rd Semester\Programming II\not-runescape\NotRunescape\obj\Debug\net10.0\NotRunescape.AssemblyInfo.cs
+D:\Documents\EASV\Second Year\3rd Semester\Programming II\not-runescape\NotRunescape\obj\Debug\net10.0\NotRunescape.csproj.CoreCompileInputs.cache
+D:\Documents\EASV\Second Year\3rd Semester\Programming II\not-runescape\NotRunescape\obj\Debug\net10.0\NotRunescape.sourcelink.json
+D:\Documents\EASV\Second Year\3rd Semester\Programming II\not-runescape\NotRunescape\obj\Debug\net10.0\NotRunescape.dll
+D:\Documents\EASV\Second Year\3rd Semester\Programming II\not-runescape\NotRunescape\obj\Debug\net10.0\refint\NotRunescape.dll
+D:\Documents\EASV\Second Year\3rd Semester\Programming II\not-runescape\NotRunescape\obj\Debug\net10.0\NotRunescape.pdb
+D:\Documents\EASV\Second Year\3rd Semester\Programming II\not-runescape\NotRunescape\obj\Debug\net10.0\NotRunescape.genruntimeconfig.cache
+D:\Documents\EASV\Second Year\3rd Semester\Programming II\not-runescape\NotRunescape\obj\Debug\net10.0\ref\NotRunescape.dll

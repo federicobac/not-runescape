@@ -4,6 +4,21 @@ using OsrsTracker;
 var bossLogs = new List<BossLog>();
 var player = new Player();
 
+string characterName = "";
+
+while (string.IsNullOrWhiteSpace(characterName))
+{
+    Console.WriteLine("Enter character name: ");
+    characterName = Console.ReadLine() ?? "";
+
+    if (string.IsNullOrWhiteSpace(characterName))
+    {
+        Console.WriteLine("Character name cannot be empty");
+    }
+}
+
+Console.WriteLine($"Welcome to Gielinor, {characterName}");
+
 Console.WriteLine("=== OSRS Boss & Combat Tracker ===");
 
 while (true)
